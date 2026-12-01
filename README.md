@@ -8,6 +8,7 @@ O objetivo do jogo é controlar um cavaleiro que precisa explorar uma masmorra, 
 
 ## 📁 Organização do repositório
 
+```text
 knights-quest/
 ├── README.md
 ├── versao-original/
@@ -16,6 +17,7 @@ knights-quest/
 └── versao-alterada/
     ├── quest.py
     └── images/
+```
 
 O repositório contém duas versões do projeto:
 
